@@ -72,10 +72,10 @@
         "ru": "Заказ"
       },
       "description": {
-        "tr": "WhatsApp ile sipariş (demo).",
-        "en": "Order via WhatsApp (demo).",
+        "tr": "WhatsApp ile sipariş.",
+        "en": "Order via WhatsApp.",
         "ar": "الطلب عبر واتساب (تجريبي).",
-        "de": "Bestellung über WhatsApp (Demo).",
+        "de": "Bestellung über WhatsApp.",
         "ru": "Заказ через WhatsApp (демо)."
       },
       "path": "teklif-al",
